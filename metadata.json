@@ -1,0 +1,7 @@
+{
+  "name": "ReciboSmart - Sistema Profissional de Recibos",
+  "description": "Um sistema completo para geração, gestão e impressão de recibos de pagamento, turbinado com IA para preenchimento automático e análise de dados.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
